@@ -3,18 +3,18 @@
  "ok": true,
  "plan": "plus",
  "h5": {
-  "used": 7.0,
-  "left": 93.0,
+  "used": 10.0,
+  "left": 90.0,
   "reset": 1798055822,
   "win": 18000
  },
  "d7": {
-  "used": 71.0,
-  "left": 29.0,
+  "used": 72.0,
+  "left": 28.0,
   "reset": 1798327408,
   "win": 604800
  },
- "ts": 1798038055,
- "last_success_at": 1798038055,
+ "ts": 1798038175,
+ "last_success_at": 1798038175,
  "error": null
 }
