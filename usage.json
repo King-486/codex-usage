@@ -1,20 +1,10 @@
 {
  "schema": 2,
- "ok": true,
- "plan": "plus",
- "h5": {
-  "used": 0.0,
-  "left": 100.0,
-  "reset": 1798531019,
-  "win": 18000
- },
- "d7": {
-  "used": 0.0,
-  "left": 100.0,
-  "reset": 1799117819,
-  "win": 604800
- },
- "ts": 1798513019,
- "last_success_at": 1798513019,
- "error": null
+ "ok": false,
+ "plan": "",
+ "h5": null,
+ "d7": null,
+ "ts": 1798513138,
+ "last_success_at": 0,
+ "error": "invalid_cache"
 }
